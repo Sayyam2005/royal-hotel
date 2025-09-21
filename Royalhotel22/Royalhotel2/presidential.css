@@ -1,0 +1,200 @@
+.room-details-page {
+    padding: 50px 20px;
+    text-align: center;
+  }
+  .room-type {
+    margin-bottom: 40px;
+    background-color:  #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  .room-image {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 1px;
+    margin-bottom: 20px;
+  }
+  .room-images
+  {
+    width: 150%;
+    max-width: 544px;
+    border-radius: 1px;
+    margin-bottom: 20px;
+  }
+  .room-imagess
+  {
+    width: 150%;
+    max-width: 504px;
+    border-radius: 1px;
+    margin-bottom: 20px;
+  }
+  .deluxe-type h3 {
+    margin-top: 10px;
+    color: #333;
+  }
+  .deluxe-type p {
+    color: #666;
+  }
+  .deluxe-type ul {
+    list-style: disc;
+    text-align: left;
+    display: inline-block;
+    margin: 0;
+    padding-left: 20px;
+  }
+  .deluxe-type li {
+    margin-bottom: 5px;
+  }
+  .cta-btn {
+    display: inline-block;
+    background-color: #ff7f50;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+    margin-bottom: 0px;
+    transition: background-color 0.3s ease;
+  }
+  .cta-btn:hover {
+    background-color: #f0efef;
+  }
+  .footer {
+    background-color: #0f0f10;
+    color: white;
+    padding: 30px 20px;
+  }
+  
+  
+.footer {
+  background-color: #0f0f10;
+  color: white;
+  padding: 30px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.footer-section {
+  width: 30%;
+  min-width: 250px;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 5px 0;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #a8e6cf;
+}
+
+.logo {
+  width: 140px;
+  margin-bottom: 10px;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  margin-right: 10px;
+  display: inline-block;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  text-align: center;
+}
+
+.room-details-page {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2, h3 {
+  color: #333;
+}
+
+/* Slideshow Styles */
+.slideshow-container {
+  position: relative;
+  max-width: 100%;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.mySlides {
+  display: none;
+}
+
+.room-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Dots for Slideshow Navigation */
+.dots-container {
+  text-align: center;
+  padding: 10px;
+}
+
+.dot {
+  cursor: pointer;
+  height: 12px;
+  width: 12px;
+  margin: 5px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
